@@ -1,12 +1,14 @@
 # Hardware
 
+This page describes the used parts to build the CO2-Ampel. This allows you to build your own. If you don't want to collect the needed parts or are looking for the finished product, please check our [online shop](https://www.bastelgarage.ch/co2-ampel-mit-smileys-und-balkenanzeige) for further details.
+
 ## Board
 
 ESP8266 development board
 
 ## Sensors
 
-### Sensirion SCD30
+### [Sensirion SCD30](https://www.bastelgarage.ch/co2-sensor-scd30-sensirion)
 
 - Operating voltage: 3.3 V – 5.5 V
 - Interface: UART oder I2C
@@ -29,3 +31,12 @@ ESP8266 development board
 Connected to analog pin (A0).
 
 - Interface: analog
+
+## Visualization
+
+Connected to pin 12 (GPIO12, D12).
+
+- 8 WS2812B
+
+## Case
+
