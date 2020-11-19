@@ -40,3 +40,4 @@ Connected to pin 12 (GPIO12, D12).
 
 ## Case
 
+3D printed with PLA.
