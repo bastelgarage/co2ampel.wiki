@@ -1,0 +1,9 @@
+The CO2-Ampel is a device that can easily be "hacked". This means that you can add your own extensions, create modifications or run your own code on it.
+
+Basic facts:
+
+- Communication to the [Sensirion SCD30](https://www.bastelgarage.ch/co2-sensor-scd30-sensirion) happens over i2c. Its address is **0x61**. 
+- The LDR is connected to the ananlog pin (AO)
+- The WS2812B are connected to pin 12 (GPIO12)
+
+If you have a cool modification, please let us know.
