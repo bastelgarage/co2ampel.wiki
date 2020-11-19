@@ -1,0 +1,20 @@
+# Troubleshooting
+
+## Which firmware release am I running?
+
+Connect your CO2-Ampel with an USB cable to your laptop or desktop computer. You need a terminal emulator (e.g., `minicom`, `pico` or `putty`). If you have the Arduino IDE installed then "Tools -> Serial monitor".
+
+Your CO2-Ampel is printing log messages to the serial console.
+
+```text
+Infos unter www.co2ampel.ch Software V4.2.beta
+```
+
+## How can I connect to a different WLAN network?
+
+Press the button on the back of the CO2-Ampel two times and connect with your smartphone or laptop to Wifi network `co2ampel`. The web interface to adjust your settings is located at 192.168.4.1.
+
+
+## How can I calibrate the Sensirion SCD30 sensor?
+
+Starting with the 4.2 firmware release, by pressing the button behind the hole of the back of the case.
