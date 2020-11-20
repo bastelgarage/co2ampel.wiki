@@ -18,3 +18,13 @@ Press the button on the back of the CO2-Ampel two times and connect with your sm
 ## How can I calibrate the Sensirion SCD30 sensor?
 
 Starting with the 4.2 firmware release, by pressing the button behind the hole of the back of the case.
+
+## My CO2-Ampel is completely broken! Nothing is working!
+
+Install `esptool` and use it to erase the flash of the ESP8266 board. Adjust the port as needed.
+
+```bash
+$ esptool --port /dev/ttyUSB0 erase_flash
+```
+
+Now, [flash](https://github.com/bastelgarage/co2ampel/wiki/Flashing) a new firmware.
