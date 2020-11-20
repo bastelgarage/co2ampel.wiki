@@ -6,5 +6,6 @@ Basic facts:
 - SDA: GPIO4/D2, SDL: GPIO5/D1
 - The LDR is connected to the analog pin AO/ADC
 - The WS2812B are connected to pin GPIO15/D8
+- The button is connected to GPIO0/D3
 
 If you have a cool modification, please let us know.
