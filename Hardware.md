@@ -4,7 +4,7 @@ This page describes the used parts to build the CO2-Ampel. This allows you to bu
 
 ## Board
 
-ESP8266 development board
+ESP8266 development board (WeMos D1 mini)
 
 ## Sensors
 
