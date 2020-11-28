@@ -10,6 +10,6 @@ If you want to use a different firmware release, a new release or [run your own 
 
 - Connect your CO2-Ampel to your laptop/computer
 - Load the code into the Arduino IDE. "File -> Open...", go the folder there the code is located and choose `ampel-main.ino` under "ampel" to load all files.
-- Go to "Tools -> Boards -> ESP8266 Boards (2.x.x)" and choose "NodeMCU 1.0 (ESP-12E Module)"
+- Go to "Tools -> Boards -> ESP8266 Boards (2.x.x)" and choose "LOLIN(WEMOS) D1 R" & mini"
 - Select the port where your CO2-Ampel is connected, "Tools -> Ports"
 - Upload your code
