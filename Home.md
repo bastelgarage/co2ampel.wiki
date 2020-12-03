@@ -10,7 +10,7 @@ Technical details:
 - CO2 sensor: Sensirion SCD30
   - CO2 sensor accuracy: +-30 ppm + 3% MV
 - Environmental conditions: 0-85 % relative humidity, temperature 0-50 °C
-- LED visualization: WS2812B
+- LED visualization: WS2812B (12x)
 - Case: PLA (FDM)
 - Display size: 153x93 mm
 
@@ -22,6 +22,6 @@ Technische Details:
 - CO2-Sensor: Sensirion SCD30
   - CO2-Sensor Genauigkeit: +-30 ppm + 3% MV
 - Umgebungsbedingungen: 0-85 % relative Feuchte, Temperatur 0-50 °C
-- LED-Anzeige: WS2812B
+- LED-Anzeige: WS2812B (12x)
 - Gehäuse: PLA Kunststoff (FDM)
 - Anzeige: 153x93 mm
