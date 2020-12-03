@@ -4,10 +4,10 @@
 
 Connect your CO2-Ampel with an USB cable to your laptop or desktop computer. You need a terminal emulator (e.g., `minicom`, `pico` or `putty`). If you have the Arduino IDE installed then "Tools -> Serial monitor".
 
-Your CO2-Ampel is printing log messages to the serial console.
+Your CO2-Ampel is printing log messages to the serial console. This includes the used firmware release.
 
 ```text
-Infos unter www.co2ampel.ch Software V4.2.beta
+Firmware release: 4.3
 ```
 
 ## How can I connect to a different WLAN network?
