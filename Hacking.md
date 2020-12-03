@@ -13,4 +13,14 @@ Basic facts:
   - R3: 10 kOhm
   - R4: 0 Ohm (Bridge for the SCD30, needed for a MH-Z19B)
 
-If you have a cool modification, please let us know.
+## Additional sensors
+
+Remove the lower back cover to get access to the unpopulated header for the i2c bus.
+
+![i2c](https://raw.githubusercontent.com/bastelgarage/co2ampel/master/images/hardware-header.png)
+
+Using pins of the ESP8266 development board requires more skills as you have to solder the connection. Also, the CO2-Ampel has to be dissembled completely. The GPIOs of the ESP8266 development board would allow you to extend the device even more.
+
+## Modifications
+
+If you have a cool modification, please let us know. We would be happy to list it here.
