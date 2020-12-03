@@ -28,3 +28,7 @@ $ esptool --port /dev/ttyUSB0 erase_flash
 ```
 
 Now, [flash](https://github.com/bastelgarage/co2ampel/wiki/Flashing) a new firmware.
+
+## I think that part X is broken?
+
+Check the [`testing` directory](https://github.com/bastelgarage/co2ampel/tree/master/testing) in this repository. We provide some simple test sketches which allows you to test the different hardware parts of the CO2-Ampel. Upload the sketches which the Arduino IDE and monitor the serial console.
