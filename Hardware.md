@@ -34,9 +34,9 @@ Connected to analog pin (A0).
 
 ## Visualization
 
-Connected to pin 12 (GPIO12, D12).
+Connected to GPIO15/D8.
 
-- 8 WS2812B
+- LED strip (12 LEDs) WS2812B
 
 ## Case
 
