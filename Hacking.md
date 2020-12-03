@@ -6,7 +6,17 @@ Basic facts:
 - Communication to the [Sensirion SCD30](https://www.bastelgarage.ch/co2-sensor-scd30-sensirion) happens over i2c. Its address is **0x61**. 
 - SDA: GPIO4/D2, SCL: GPIO5/D1
 - The LDR is connected to the analog pin AO/ADC
-- The WS2812B (12 LEDS) are connected to pin GPIO15/D8
+- The WS2812B (12 LEDS) are connected to pin GPIO15/D8. Numbering of the LEDs , see below (front view).
+
+  ```text
+  0 o    o 11
+  1 o    o 10
+  2 o    o 9
+  3 o    o 8
+  4 o    o 7
+  5 o    o 6
+  ```
+
 - The button is connected to GPIO0/D3
 - Resistor:
   - R1: 470 Ohm
